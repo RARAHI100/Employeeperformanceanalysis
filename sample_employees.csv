@@ -1,0 +1,26 @@
+Employee ID,Team Members,Team,Signed In,Task(Completed),Task(In Progress),Performance Rating,Total Tasks
+1000,Emp_001,Marketing,178,29,7,3.89,36
+1001,Emp_002,Finance,161,24,6,4.63,33
+1002,Emp_003,HR,179,16,8,4.0,28
+1003,Emp_004,Finance,199,21,7,4.6,31
+1004,Emp_005,Finance,134,17,4,4.46,25
+1005,Emp_006,Sales,181,24,1,3.53,29
+1006,Emp_007,HR,181,12,4,2.72,18
+1007,Emp_008,HR,166,23,7,3.35,34
+1008,Emp_009,HR,181,26,9,4.04,38
+1009,Emp_010,Finance,170,13,8,4.03,25
+1010,Emp_011,Marketing,174,27,8,3.86,37
+1011,Emp_012,HR,183,17,0,3.13,19
+1012,Emp_013,Finance,122,13,8,3.79,24
+1013,Emp_014,Sales,170,11,6,3.38,18
+1014,Emp_015,Marketing,126,15,8,4.73,24
+1015,Emp_016,Sales,140,31,7,4.45,42
+1016,Emp_017,Marketing,192,19,0,4.16,19
+1017,Emp_018,Finance,158,13,7,3.04,24
+1018,Emp_019,Engineering,137,31,7,3.09,41
+1019,Emp_020,Marketing,123,27,2,2.59,32
+1020,Emp_021,Sales,179,21,0,4.13,24
+1021,Emp_022,Finance,133,11,7,2.76,21
+1022,Emp_023,Marketing,128,19,2,3.51,24
+1023,Emp_024,Engineering,172,13,2,2.96,17
+1024,Emp_025,Engineering,121,23,0,4.56,24
